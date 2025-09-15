@@ -1,0 +1,11 @@
+com\bloodbridge\repository\NeedyRepository.class
+com\bloodbridge\controller\DonorController.class
+com\bloodbridge\model\Needy.class
+com\bloodbridge\service\EmailService.class
+com\bloodbridge\controller\TestController.class
+com\bloodbridge\service\DonorService.class
+com\bloodbridge\model\Donor.class
+com\bloodbridge\controller\NeedyController.class
+com\bloodbridge\repository\DonorRepository.class
+com\bloodbridge\BloodBridgeApplication.class
+com\bloodbridge\service\NeedyService.class

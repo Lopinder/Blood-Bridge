@@ -1,0 +1,11 @@
+D:\blood-bridge\bloodbridge\src\main\java\com\bloodbridge\BloodBridgeApplication.java
+D:\blood-bridge\bloodbridge\src\main\java\com\bloodbridge\controller\DonorController.java
+D:\blood-bridge\bloodbridge\src\main\java\com\bloodbridge\controller\NeedyController.java
+D:\blood-bridge\bloodbridge\src\main\java\com\bloodbridge\controller\TestController.java
+D:\blood-bridge\bloodbridge\src\main\java\com\bloodbridge\model\Donor.java
+D:\blood-bridge\bloodbridge\src\main\java\com\bloodbridge\model\Needy.java
+D:\blood-bridge\bloodbridge\src\main\java\com\bloodbridge\repository\DonorRepository.java
+D:\blood-bridge\bloodbridge\src\main\java\com\bloodbridge\repository\NeedyRepository.java
+D:\blood-bridge\bloodbridge\src\main\java\com\bloodbridge\service\DonorService.java
+D:\blood-bridge\bloodbridge\src\main\java\com\bloodbridge\service\EmailService.java
+D:\blood-bridge\bloodbridge\src\main\java\com\bloodbridge\service\NeedyService.java
